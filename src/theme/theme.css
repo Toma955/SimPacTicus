@@ -1,0 +1,116 @@
+/* ============================================================
+   TEMA — temeljne boje: bijela · crna · plava · crvena · zelena
+   Logičan slijed: plava (akcija) → zelena (uspjeh) · crvena (upozorenje)
+   ============================================================ */
+
+:root {
+  /* Temelj */
+  --color-white: #ffffff;
+  --color-black: #0a0a0a;
+  --color-blue: #0047ab;
+  --color-blue-hover: #003580;
+  --color-blue-light: #e8f0fb;
+  --color-red: #c8102e;
+  --color-red-light: #fdf2f4;
+  --color-green: #0d7a4a;
+  --color-green-light: #ecfdf3;
+
+  /* Pozadine — topli tonovi */
+  --color-bg-cream: #ece0d1;
+  --color-bg-warm: #dbc1ac;
+
+  /* Neutrali (izvedeni iz crne/bijele) */
+  --color-bg: var(--color-bg-cream);
+  --color-surface: var(--color-white);
+  --color-text: #3d3d3d;
+  --color-text-heading: var(--color-black);
+  --color-text-muted: #6b6b6b;
+  --color-border: #e5e5e5;
+  --color-border-strong: #cccccc;
+
+  /* Semantička mapiranja */
+  --color-primary: var(--color-blue);
+  --color-primary-hover: var(--color-blue-hover);
+  --color-primary-light: var(--color-blue-light);
+  --color-success: var(--color-green);
+  --color-success-light: var(--color-green-light);
+  --color-error: var(--color-red);
+  --color-error-light: var(--color-red-light);
+  --color-egradjan: var(--color-red);
+  --color-egradjan-light: var(--color-red-light);
+
+  /* Tipografija */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2.125rem;
+  --text-4xl: 2.75rem;
+
+  /* Razmaci */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Layout — profi, čvrsto, minimalno zaobljeno */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(10, 10, 10, 0.04);
+  --shadow-md: 0 4px 24px rgba(10, 10, 10, 0.06);
+  --shadow-lg: 0 8px 40px rgba(10, 10, 10, 0.08);
+
+  --header-height: 72px;
+  --content-max: 1080px;
+  --auth-max: 440px;
+
+  --bp-mobile: 768px;
+  --bp-tablet: 1024px;
+  --bp-desktop: 1280px;
+
+  --preloader-duration: 1.2s;
+}
+
+[data-theme='dark'] {
+  --color-bg-cream: #1c1816;
+  --color-bg-warm: #2b231d;
+  --color-bg: var(--color-bg-cream);
+  --color-surface: #242018;
+  --color-text: #e8e2dc;
+  --color-text-heading: #f7f2ee;
+  --color-text-muted: #b8aea4;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --code-bg: #2a221d;
+}
+
+/* Kompatibilnost */
+:root {
+  --text: var(--color-text);
+  --text-h: var(--color-text-heading);
+  --bg: var(--color-bg);
+  --border: var(--color-border);
+  --accent: var(--color-primary);
+  --accent-bg: var(--color-primary-light);
+  --accent-border: var(--color-primary);
+  --code-bg: #f5f5f5;
+  --shadow: var(--shadow-md);
+  --sans: var(--font-sans);
+  --heading: var(--font-heading);
+  --mono: var(--font-mono);
+}
